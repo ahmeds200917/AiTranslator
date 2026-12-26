@@ -19,4 +19,16 @@ fi
 test -s "$IPK"
 echo 'Installing AITranslator (force reinstall)...'
 opkg --force-reinstall install "$IPK"
-echo 'Installation successful. Restart Enigma2 to use the new version.'
+echo 'Installation successful.'
+printf '\n%s\n%s\n%s\n%s\n%s\n\n' \
+'**************************************************' \
+'**                                              **' \
+'**         Created by Eng:Ahmed Shawky          **' \
+'**                                              **' \
+'**************************************************'
+echo 'Restarting Enigma2 GUI...'
+
+sync
+init 4
+sleep 3
+init 3
